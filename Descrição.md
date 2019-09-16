@@ -19,3 +19,4 @@ Operação
 
 Atenção: criar branchs para fazer o desenvolvimento seguindo o exemplo abaixo:
 **nomeDesenvolvedor#numeroIssue**
+**joao#1**
