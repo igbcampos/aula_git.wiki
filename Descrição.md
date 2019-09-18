@@ -6,7 +6,7 @@ Lembrando que cada um tem que fazer pelos menos uma atividade,e também tem que 
 
 Exemplos.: **nomeDesenvolvedor#numeroIssue** e **joao#1**
 
-É importante colocar esse jogo da velha e o número correta da issue porque o github está monitorando automaticamente o avanço das issues com base nesse padrão. Sem contar que o objetivo dessa atividade é treinar a forma que vamos desenvolver daqui pra frente. Portanto: **play by the rules**!
+É importante colocar esse jogo da velha e o número correta da issue porque o github está monitorando automaticamente o avanço das issues com base nesse padrão. Sem contar que o objetivo dessa atividade é treinar a forma que vamos desenvolver daqui pra frente. Portanto: **PLAY BY THE RULES!**
 
 Cliente:
 * Nome
