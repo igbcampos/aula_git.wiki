@@ -4,7 +4,7 @@ O professou pediu para desenvolver um sisteminha bancário. Segue a descrição 
 
 Cliente:
 * Nome
-* Senha
+* Senha (se eu não me engano, o professor mudou de ideia no final e disse que não precisava mais desse campo)
 * List<Conta>
 
 Conta:
